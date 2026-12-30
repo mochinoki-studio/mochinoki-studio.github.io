@@ -163,6 +163,9 @@
   .mk { display: inline-block; min-width: 1.2em; font-weight: 700; }
   .mk.yes { color: #e06a9a; } .mk.lim { color: #d99a2b; } .mk.lock { filter: grayscale(0.2); }
   .btn { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 13px; }
+  .get { margin: 4px 0; }
+  .store { display: inline-block; padding: 12px 24px; border-radius: 999px; background: #f3a6c8; color: #3a2028; font: 18px/1.35 var(--display); text-decoration: none; }
+  .store:hover, .store:focus-visible { filter: brightness(1.05); }
   .btn.plus { background: #f3a6c8; color: #3a2028; border-color: #f3a6c8; }
   @media (max-width: 640px) {
     .plans-head { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
